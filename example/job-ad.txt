@@ -1,0 +1,1 @@
+We want a developer who knows Python, SQL and Docker, and who writes tests.

@@ -1,0 +1,4 @@
+SQL
+Python
+Power BI
+Tableau

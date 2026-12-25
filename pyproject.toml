@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cited-cv"
+version = "0.1.0"
+description = "Write a CV in Markdown where every line points at its evidence, and check the PDF the way a screening system reads it."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "cited_cv/fonts/*/LICENSE.md"]
+requires-python = ">=3.11"
+dependencies = ["pdfplumber>=0.11", "pypdf>=5", "python-docx>=1.1"]
+
+[project.scripts]
+cited-cv = "cited_cv.__main__:main"
+
+[tool.setuptools]
+packages = ["cited_cv"]
+
+[tool.setuptools.package-data]
+cited_cv = ["keywords.txt", "fonts/*/*"]

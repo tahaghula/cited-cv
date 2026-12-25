@@ -1,0 +1,59 @@
+SQL
+Python
+R
+Excel
+Power BI
+Tableau
+Looker
+Google Sheets
+pandas
+NumPy
+scikit-learn
+statistics
+regression
+hypothesis testing
+A/B testing
+data cleaning
+data visualisation
+data visualization
+dashboards
+dashboard
+ETL
+machine learning
+data mining
+data analysis
+reporting
+KPI
+predictive modelling
+predictive modeling
+Spark
+Kafka
+Hadoop
+PostgreSQL
+MySQL
+BigQuery
+Snowflake
+Databricks
+AWS
+Azure
+GCP
+Git
+Docker
+TypeScript
+JavaScript
+React
+Next.js
+Node.js
+Java
+C++
+Linux
+REST API
+Agile
+Scrum
+seaborn
+Matplotlib
+Jupyter
+deep learning
+NLP
+TensorFlow
+PyTorch
