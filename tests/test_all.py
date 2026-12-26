@@ -36,6 +36,16 @@ def write_temp_cv(text: str) -> Path:
     return p
 
 
+class Pages(unittest.TestCase):
+    """The files the pages point to exist."""
+
+    def test_links_on_the_pages_open(self):
+        root = Path(__file__).resolve().parent.parent
+        for page in root.glob("*.md"):
+            for link in re.findall(r"\]\((?!https?:)([^)#\s]+)", page.read_text(encoding="utf-8")):
+                self.assertTrue((root / link).exists(), f"{page.name}: {link}")
+
+
 class ParseTests(unittest.TestCase):
     def test_parse_reads_sections_entries_and_ids(self):
         cv = source.parse_cv((FIX / "good.md").read_text(encoding="utf-8"))
