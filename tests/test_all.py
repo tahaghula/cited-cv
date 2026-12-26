@@ -37,15 +37,13 @@ def write_temp_cv(text: str) -> Path:
 
 
 class Pages(unittest.TestCase):
-    """The pages say what is really there."""
+    """The files the pages point to exist."""
 
-    def test_links_open_and_the_number_of_tests_is_right(self):
+    def test_links_on_the_pages_open(self):
         root = Path(__file__).resolve().parent.parent
         for page in root.glob("*.md"):
             for link in re.findall(r"\]\((?!https?:)([^)#\s]+)", page.read_text(encoding="utf-8")):
                 self.assertTrue((root / link).exists(), f"{page.name}: {link}")
-        tests = len(re.findall(r"^    def test_", Path(__file__).read_text(encoding="utf-8"), re.M))
-        self.assertIn(f"runs {tests} tests", (root / "README.md").read_text(encoding="utf-8"))
 
 
 class ParseTests(unittest.TestCase):

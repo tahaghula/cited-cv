@@ -1,6 +1,7 @@
 # Security and privacy
 
 A CV is personal data. This tool runs on your computer: the code opens no network connection, and Chrome is only asked to print a local file.
+Chrome may still make background connections of its own.
 The PDF, the Word file and the HTML go into the folder you choose. Keep your own CV, contact details and evidence file out of a
 public fork.
 
