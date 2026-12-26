@@ -73,7 +73,9 @@ The PDF is also tagged for screen readers.
 
 ## Tests
 
-`python -m unittest` runs 76 tests, some of which print real PDFs. CI runs them on Linux, macOS and Windows.
+`python -m unittest` runs 77 tests, some of which print real PDFs. CI runs them on Linux, macOS and Windows.
+
+[CONTRIBUTING.md](CONTRIBUTING.md) says what helps most, [SECURITY.md](SECURITY.md) what happens to your data.
 
 ## Licence
 
